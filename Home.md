@@ -1,6 +1,6 @@
-Please see the [README](https://github.com/tombenner/nui#nui) for basic documentation on using NUI.
+Please see the [README](https://github.com/tombenner/nui#nui) for basic documentation.
 
-## Quick Navigation
+## Pages
 
 * [[Roadmap]]
 * [[Apps Using NUI]]
