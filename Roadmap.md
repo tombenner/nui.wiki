@@ -1,5 +1,5 @@
 @Stunner and I (@timbodeit) were recently added as maintainers to the NUI project.
-We're working towards shipping a 0.6.0 release, that will offer renderer customization, bring support for frameworks and native imports in Swift.
+We're working towards shipping a 0.6.0 release, that will offer [renderer customization](https://github.com/tombenner/nui/issues/317), bring support for frameworks and native imports in Swift.
 Once this version is released, we'll work through the remaining pull requests.
 
 If you want to contribute, here are some things you could do:
